@@ -1,9 +1,20 @@
-# =========================================================
-# OS / IDE
-# =========================================================
+.venv/
+__pycache__/
+*.pyc
+*.csv
+kote_finetuned_45/
+output/
 .DS_Store
-Thumbs.db
+
+# 로컬 전용 - 커밋 금지
+.env
+backend/.env
+.idea/
 .vscode/
+
+backend/data/
+notebooks/018.감성대화/
+
 .idea/
 *.iml
 
@@ -53,6 +64,7 @@ backend/data/chroma/
 backend/data/chroma_db/
 backend/persist/
 backend/vectorstore/
+backend/uploads/
 
 backend/*.db
 backend/*.sqlite
@@ -74,6 +86,13 @@ frontend/.metro-cache/
 
 # Watchman
 frontend/.watchmanconfig
+
+# =========================================================
+# TTS
+# =========================================================
+tts-service/checkpoints_v2
+tts-service/processed/
+tts-service/__pycache__
 
 # =========================================================
 # ANDROID (React Native)
